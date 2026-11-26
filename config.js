@@ -11,6 +11,11 @@ window.SITE_CONFIG = {
     ctaText: "阅读我的极简博客",
     url: "https://blog.zhutingxuan.ggff.net"
   },
+  gongfang: {
+    label: "攻防题库",
+    ctaText: "网络攻防期末题库",
+    url: "https://gongfang.zhutingxuan.ggff.net"
+  },
 
   // 1. 个人简介卡片
   profile: {
@@ -135,6 +140,15 @@ window.SITE_CONFIG = {
 
   // 5. 作品展示 & 学习记录（type 可选 "project" 或 "note"）
   showcase: [
+    {
+      type: "project",
+      typeLabel: "作品项目",
+      title: "电力网络攻防 · 期末交互题库",
+      summary: "收录《电力网络攻击与防御技术（2025年版）》全七章 841 题与 72 张原文档配图，支持单选/判断/简答/编程交互刷题、即时解析、错题本与模拟考试。",
+      date: "2026.11",
+      tags: ["期末复习", "交互题库", "Cloudflare"],
+      url: "https://gongfang.zhutingxuan.ggff.net"
+    },
     {
       type: "project",
       typeLabel: "作品项目",
