@@ -42,8 +42,8 @@ window.SITE_CONFIG = {
     {
       id: "github",
       name: "GitHub",
-      handle: "@your-github",
-      url: "#",
+      handle: "@z22308972",
+      url: "https://github.com/z22308972",
       icon: "github",
       accent: "#111827"
     },
@@ -66,8 +66,8 @@ window.SITE_CONFIG = {
     {
       id: "email",
       name: "电子邮箱",
-      handle: "hello@zhutingxuan.ggff.net",
-      copyText: "hello@zhutingxuan.ggff.net", // 点击直接复制邮箱
+      handle: "z22308972@gmail.com",
+      copyText: "z22308972@gmail.com", // 点击直接复制邮箱
       url: "",
       icon: "mail",
       accent: "#2563EB"
