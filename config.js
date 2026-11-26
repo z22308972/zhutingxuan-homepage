@@ -6,6 +6,11 @@ window.SITE_CONFIG = {
   // 顶部与网页标题
   siteTitle: "Zhutingxuan · 个人主页",
   domain: "zhutingxuan.ggff.net",
+  blog: {
+    label: "进入博客",
+    ctaText: "阅读我的极简博客",
+    url: "https://blog.zhutingxuan.ggff.net"
+  },
 
   // 1. 个人简介卡片
   profile: {
@@ -26,6 +31,14 @@ window.SITE_CONFIG = {
 
   // 2. 联系方式与社交链接（把 url 改成你的真实主页链接；email 改成你想公开的邮箱）
   socials: [
+    {
+      id: "blog",
+      name: "个人博客",
+      handle: "blog.zhutingxuan.ggff.net",
+      url: "https://blog.zhutingxuan.ggff.net",
+      icon: "blog",
+      accent: "#0D9488"
+    },
     {
       id: "github",
       name: "GitHub",
@@ -125,11 +138,20 @@ window.SITE_CONFIG = {
     {
       type: "project",
       typeLabel: "作品项目",
-      title: "我的第一个个人主页",
-      summary: "拥有专属域名 zhutingxuan.ggff.net 后搭建的第一个极简白底卡片主页，托管在 GitHub Pages。",
+      title: "我的极简个人博客",
+      summary: "极简远山侧边栏 + 柔和动态粒子背景，支持分类、标签、归档与在线 Markdown 写作，部署在 Cloudflare。",
       date: "2026.11",
-      tags: ["HTML/CSS", "GitHub Pages"],
-      url: "#"
+      tags: ["极简博客", "Cloudflare", "D1"],
+      url: "https://blog.zhutingxuan.ggff.net"
+    },
+    {
+      type: "project",
+      typeLabel: "作品项目",
+      title: "我的第一个个人主页",
+      summary: "拥有专属域名 zhutingxuan.ggff.net 后搭建的极简白底卡片主页，托管在 Cloudflare Pages。",
+      date: "2026.11",
+      tags: ["HTML/CSS", "Cloudflare Pages"],
+      url: "https://zhutingxuan.ggff.net"
     },
     {
       type: "note",
