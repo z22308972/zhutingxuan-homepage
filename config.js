@@ -47,8 +47,8 @@ window.SITE_CONFIG = {
     {
       id: "github",
       name: "GitHub",
-      handle: "@z22308972",
-      url: "https://github.com/z22308972",
+      handle: "@ztx1312993922",
+      url: "https://github.com/ztx1312993922",
       icon: "github",
       accent: "#111827"
     },
